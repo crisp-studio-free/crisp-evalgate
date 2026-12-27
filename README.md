@@ -6,8 +6,10 @@ Crisp EvalGate grades AI outputs offline, stores every run in a local history (S
 
 Version **1.0.0** · Node **18+** · **zero runtime dependencies** · CS Crisp Studio
 
-[![Crisp EvalGate — local AI eval & regression gate](assets/card.png)](https://buy.polar.sh/polar_cl_CRyOzoAvtt2sPZPEIjWIW3ibPQDYL4bSjXuzv3NcONT)
+[![Crisp EvalGate — local AI eval & regression gate](assets/card.png)](https://crisp-studio-hub.pages.dev/crisp-evalgate/demo/)
 
+- **Live demo (offline, no install):** https://crisp-studio-hub.pages.dev/crisp-evalgate/demo/
+- **Product page:** https://crisp-studio-hub.pages.dev/p/crisp-evalgate/
 - **Pro — US$39 one-time, lifetime, up to 5 devices:** https://buy.polar.sh/polar_cl_CRyOzoAvtt2sPZPEIjWIW3ibPQDYL4bSjXuzv3NcONT
 - **Store:** https://crisp-studio-hub.pages.dev/
 - **Official MCP Registry:** `io.github.crisp-studio-free/crisp-evalgate` (metadata listing — the MCP server bundle ships in the Pro package)
