@@ -1,0 +1,35 @@
+Crisp EvalGate — License
+Copyright (c) 2026 CS Crisp Studio. All rights reserved.
+
+The Free tier — running suites, the gate and exit codes, the 16 deterministic
+graders, regression detection, console and JSON output, sample reports (first 3
+cases), the latest 5 runs in list, and the list_eval_runs MCP tool — may be used,
+modified and distributed for personal and commercial projects free of charge.
+
+The Pro tier — complete HTML / JUnit XML / Markdown / JSON reports for every
+case, unlimited history, and the MCP tools run_eval_suite, diff_eval_runs and
+get_regression_report — requires a Pro license (one-time purchase, US$39):
+
+1. Grant. A Pro license grants you a non-exclusive, non-transferable, lifetime
+   license to use Crisp EvalGate Pro in unlimited personal and commercial
+   projects, including client work. One license key covers up to five (5)
+   devices; activations can be released at any time in the Polar customer
+   portal or with the deactivate command.
+
+2. Restrictions. You may not sell, resell, sublicense, redistribute or publish
+   this package, the Pro CLI or MCP bundle, or its source code as an eval
+   framework, template, starter kit or similar product, whether paid or free.
+   You may not share license keys.
+
+3. Ownership. CS Crisp Studio retains all copyright and intellectual property
+   rights in the software. No trademark rights are granted.
+
+4. Warranty. The software is provided "as is", without warranty of any kind,
+   express or implied, including but not limited to the warranties of
+   merchantability, fitness for a particular purpose and non-infringement.
+
+5. Refunds. Requests within 14 days of purchase are handled at the support
+   address below.
+
+Support: a27685608@gmail.com
+Store: https://crisp-studio-hub.pages.dev/

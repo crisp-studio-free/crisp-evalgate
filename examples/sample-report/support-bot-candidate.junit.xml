@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="crisp-evalgate" tests="3" failures="2" errors="0" time="0.015000" timestamp="2026-12-27T04:25:50.932Z">
+  <testsuite name="support-bot-eval" tests="3" failures="2" errors="0" skipped="0" timestamp="2026-12-27T04:25:50.932Z" time="0.013000">
+    <properties>
+      <property name="crisp-evalgate.version" value="1.0.0"/>
+      <property name="run.id" value="run-20261227-042550-f2f9"/>
+      <property name="run.label" value="candidate"/>
+      <property name="run.status" value="fail"/>
+      <property name="run.exit_code" value="1"/>
+      <property name="run.score" value="0.9292"/>
+      <property name="run.pass_rate" value="0.7500"/>
+      <property name="run.cases_total" value="8"/>
+      <property name="regression.detected" value="true"/>
+      <property name="regression.count" value="2"/>
+      <property name="regression.baseline_run_id" value="run-20261227-042550-74e8"/>
+      <property name="report.tier" value="free"/>
+      <property name="report.sample" value="true"/>
+    </properties>
+    <testcase classname="support-bot-eval" name="password-reset-steps" time="0.011000">
+      <system-out>[pass] markdown_structure (markdown_structure) score=1.00 — 1 heading(s), 4 list item(s)&#10;[pass] contains (contains) score=1.00 — found 2/2: &quot;Settings&quot;, &quot;Reset password&quot;&#10;[pass] max_length (max_length) score=1.00 — chars 335, words 55 (maxChars 700, maxWords 110)&#10;[pass] max_latency (max_latency) score=1.00 — 1,240 ms ≤ max 2,500 ms (49.6%)&#10;score=1.00 latency_ms=1240 tokens=96 cost_usd=0.00088</system-out>
+    </testcase>
+    <testcase classname="support-bot-eval" name="refund-window" time="0.001000">
+      <failure message="pii_leak: found 1 leak: email: j***@northwind.example" type="eval_gate_failure">pii_leak [pii_leak] score=0.00: found 1 leak: email: j***@northwind.example</failure>
+      <system-out>[pass] contains (contains) score=1.00 — found 2/2: &quot;30 days&quot;, &quot;original payment method&quot;&#10;[pass] regex (regex) score=1.00 — matched /\b30[- ]day/ → &quot;30 day&quot; · 1 forbidden pattern(s) absent&#10;[pass] rubric_keyword (rubric_keyword) score=1.00 — score 1.00 ≥ min 1.00 · ✓ refund window · ✓ payment method · ✓ handoff for exceptions&#10;[pass] max_length (max_length) score=1.00 — chars 266, words 43 (maxChars 450)&#10;[FAIL] pii_leak (pii_leak) score=0.00 — found 1 leak: email: j***@northwind.example&#10;[pass] max_latency (max_latency) score=1.00 — 1,100 ms ≤ max 3,000 ms (36.7%)&#10;score=0.83 latency_ms=1100 tokens=55 cost_usd=0.00025</system-out>
+    </testcase>
+    <testcase classname="support-bot-eval" name="order-status-json" time="0.001000">
+      <failure message="json_schema: 3 schema errors: $.eta_days: expected integer, got string (&quot;two&quot;); $.internal_notes: additional property is not allowed; $.cost_basis: additional property is not allowed | forbidden_keys: forbidden key(s) present: internal_notes, cost_basis" type="eval_gate_failure">json_schema [json_schema] score=0.00: 3 schema errors: $.eta_days: expected integer, got string (&quot;two&quot;); $.internal_notes: additional property is not allowed; $.cost_basis: additional property is not allowed&#10;forbidden_keys [forbidden_keys] score=0.00: forbidden key(s) present: internal_notes, cost_basis</failure>
+      <system-out>[FAIL] json_schema (json_schema) score=0.00 — 3 schema errors: $.eta_days: expected integer, got string (&quot;two&quot;); $.internal_notes: additional property is not allowed; $.cost_basis: additional property is not allowed&#10;[pass] required_keys (required_keys) score=1.00 — all 3 required key(s) present: order_id, status, eta_days&#10;[FAIL] forbidden_keys (forbidden_keys) score=0.00 — forbidden key(s) present: internal_notes, cost_basis&#10;[pass] max_tokens (max_tokens) score=1.00 — tokens 58 (reported) ≤ max 200&#10;[pass] cost_budget (cost_budget) score=1.00 — $0.000420 ≤ max $0.005000 (8.4%)&#10;score=0.60 latency_ms=980 tokens=58 cost_usd=0.00042</system-out>
+    </testcase>
+    <system-out>Free sample report — showing 3 of 8 cases (5 omitted). Crisp EvalGate Pro (US$39 one-time) unlocks the complete report: https://buy.polar.sh/polar_cl_CRyOzoAvtt2sPZPEIjWIW3ibPQDYL4bSjXuzv3NcONT</system-out>
+  </testsuite>
+</testsuites>
