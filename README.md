@@ -207,7 +207,7 @@ The files under `examples/sample-report/` are the Free-sample Markdown and JUnit
 | MCP tools | `list_eval_runs` | ✅ all 4 |
 | Devices per key | — | 5 · self-serve deactivation |
 
-Buy the lifetime license at https://buy.polar.sh/polar_cl_CRyOzoAvtt2sPZPEIjWIW3ibPQDYL4bSjXuzv3NcONT (US$39 one-time, not a subscription). Your Polar receipt shows a key like `CEVG-1C285B2D-6CE6-4BC7-B8BE-ADB6A7E304DA`.
+Buy the lifetime license at https://buy.polar.sh/polar_cl_CRyOzoAvtt2sPZPEIjWIW3ibPQDYL4bSjXuzv3NcONT (US$39 one-time, not a subscription). Your Polar receipt shows a license key with the `CEVG-` prefix (format `CEVG-XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX`).
 
 - License state is cached at `~/.crisp-evalgate/license.json` (0600), re-validated every 24 h, and works offline for 7 days after a successful check.
 - Environment: `CRISP_EVALGATE_LICENSE_KEY`, `CRISP_EVALGATE_HOME`, `CRISP_EVALGATE_OFFLINE=1` (never contact the license server).
